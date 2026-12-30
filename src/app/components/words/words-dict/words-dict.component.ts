@@ -53,7 +53,7 @@ export class WordsDictComponent implements OnInit {
       this.dictUrl = 'about:blank';
       const html = await this.htmlService.getHtml(url);
       this.dictSrc = item.htmlString(html, this.selectedWord)
-        .replace(/\n/g, ' ').replace(/"/g, '&quot;');
+        .replaceAll(/\n/g, ' ').replaceAll(/"/g, '&quot;');
       console.log(this.dictSrc);
     } else {
       this.dictSrc = null;

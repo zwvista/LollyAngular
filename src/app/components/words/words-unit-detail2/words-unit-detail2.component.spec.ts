@@ -1,6 +1,6 @@
 import { ComponentFixture, TestBed, waitForAsync } from '@angular/core/testing';
 
-import { WordsUnitDetail2Component } from './words-unit-detail.component';
+import { WordsUnitDetail2Component } from './words-unit-detail2.component';
 
 describe('WordsUnitDetail2Component', () => {
   let component: WordsUnitDetail2Component;
