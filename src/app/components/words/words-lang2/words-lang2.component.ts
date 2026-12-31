@@ -16,7 +16,7 @@ import { WordsLangDetail2Component } from '../words-lang-detail2/words-lang-deta
 })
 export class WordsLang2Component implements OnInit {
 
-  displayedColumns: string[] = ['ID', 'WORD', 'NOTE', 'ACCURACY', 'ACTION'];
+  displayedColumns: string[] = ['id', 'word', 'note', 'accuracy', 'ACTION'];
 
   appService = container.resolve(AppService);
   wordsLangService = container.resolve(WordsLangService);

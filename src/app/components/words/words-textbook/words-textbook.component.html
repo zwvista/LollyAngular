@@ -13,44 +13,44 @@
   </ng-template>
 </p-toolbar>
 <p-paginator [rows]="wordsUnitService.rows" [totalRecords]="wordsUnitService.textbookWordCount"
-             [rowsPerPageOptions]="settingsService.USROWSPERPAGEOPTIONS"
+             [rowsPerPageOptions]="settingsService.usrowsperpageoptions"
              (onPageChange)="paginate($event)"></p-paginator>
 <p-table [value]="wordsUnitService.textbookWords" selectionMode="single" [autoLayout]="true">
   <ng-template pTemplate="header">
     <tr>
-      <th>ID</th>
-      <th>TEXTBOOKNAME</th>
-      <th>UNIT</th>
-      <th>PART</th>
-      <th>SEQNUM</th>
-      <th>WORDID</th>
-      <th>WORD</th>
-      <th>NOTE</th>
-      <th>ACCURACY</th>
-      <th>ACTIONS</th>
+      <th>id</th>
+      <th>textbookname</th>
+      <th>unit</th>
+      <th>part</th>
+      <th>seqnum</th>
+      <th>wordid</th>
+      <th>word</th>
+      <th>note</th>
+      <th>accuracy</th>
+      <th>actions</th>
     </tr>
   </ng-template>
   <ng-template pTemplate="body" let-row let-index="rowIndex">
     <tr [pSelectableRow]="row">
-      <td>{{row.ID}}</td>
-      <td>{{row.TEXTBOOKNAME}}</td>
-      <td>{{row.UNITSTR}}</td>
-      <td>{{row.PARTSTR}}</td>
-      <td>{{row.SEQNUM}}</td>
-      <td>{{row.WORDID}}</td>
-      <td>{{row.WORD}}</td>
-      <td>{{row.NOTE}}</td>
-      <td>{{row.ACCURACY}}</td>
+      <td>{{row.id}}</td>
+      <td>{{row.textbookname}}</td>
+      <td>{{row.unitstr}}</td>
+      <td>{{row.partstr}}</td>
+      <td>{{row.seqnum}}</td>
+      <td>{{row.wordid}}</td>
+      <td>{{row.word}}</td>
+      <td>{{row.note}}</td>
+      <td>{{row.accuracy}}</td>
       <td>
         <p-button icon="fa fa-trash" [rounded]="true" severity="danger"
                 pTooltip="Delete" tooltipPosition="top" (click)="deleteWord(row)" />
-        <p-button icon="fa fa-edit" [rounded]="true" pTooltip="Edit" tooltipPosition="top" (click)="showDetailDialog(row.ID)" />
-        <p-button icon="fa fa-volume-up" [rounded]="true" [hidden]="!settingsService.selectedVoice" (click)="settingsService.speak(row.WORD)"
+        <p-button icon="fa fa-edit" [rounded]="true" pTooltip="Edit" tooltipPosition="top" (click)="showDetailDialog(row.id)" />
+        <p-button icon="fa fa-volume-up" [rounded]="true" [hidden]="!settingsService.selectedVoice" (click)="settingsService.speak(row.word)"
                 pTooltip="Speak" tooltipPosition="top" />
         <!-- https://stackoverflow.com/questions/45768583/angular-4-copy-text-to-clipboard -->
-        <p-button icon="fa fa-copy" [rounded]="true" ngxClipboard [cbContent]="row.WORD"
+        <p-button icon="fa fa-copy" [rounded]="true" ngxClipboard [cbContent]="row.word"
                 pTooltip="Copy" tooltipPosition="top" />
-        <p-button icon="fab fa-google" [rounded]="true" (click)="googleWord(row.WORD)"
+        <p-button icon="fab fa-google" [rounded]="true" (click)="googleWord(row.word)"
                 pTooltip="Google Word" tooltipPosition="top" />
         <a routerLink="/words-dict/textbook/{{index}}">
           <p-button icon="fa fa-book" [rounded]="true" pTooltip="Dictionary" tooltipPosition="top" />
@@ -62,5 +62,5 @@
   </ng-template>
 </p-table>
 <p-paginator [rows]="wordsUnitService.rows" [totalRecords]="wordsUnitService.textbookWordCount"
-             [rowsPerPageOptions]="settingsService.USROWSPERPAGEOPTIONS"
+             [rowsPerPageOptions]="settingsService.usrowsperpageoptions"
              (onPageChange)="paginate($event)"></p-paginator>

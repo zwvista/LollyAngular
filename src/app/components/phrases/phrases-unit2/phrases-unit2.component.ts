@@ -20,7 +20,7 @@ import { PhrasesUnitDetail2Component } from '../phrases-unit-detail2/phrases-uni
 export class PhrasesUnit2Component implements OnInit {
   @ViewChild('table', {static: true}) table: MatTable<MUnitWord>;
 
-  displayedColumns: string[] = ['position', 'ID', 'UNIT', 'PART', 'SEQNUM', 'PHRASEID', 'PHRASE', 'TRANSLATION', 'ACTION'];
+  displayedColumns: string[] = ['position', 'id', 'unit', 'part', 'seqnum', 'phraseid', 'phrase', 'translation', 'ACTION'];
 
   appService = container.resolve(AppService);
   phrasesUnitService = container.resolve(PhrasesUnitService);

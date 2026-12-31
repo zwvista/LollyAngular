@@ -2,7 +2,7 @@
   <ng-template #start>
     <p-button label="Back" [rounded]="true" (click)="goBack()" />
     <p-dropdown class="p-col-2" [options]="settingsService.dictsReference" [(ngModel)]="selectedDictReference"
-                optionLabel="DICTNAME" (onChange)="refreshDict()" />
+                optionLabel="dictname" (onChange)="refreshDict()" />
   </ng-template>
 </p-toolbar>
 <div class="field grid">

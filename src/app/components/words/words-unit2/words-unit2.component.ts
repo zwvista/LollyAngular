@@ -20,7 +20,7 @@ export class WordsUnit2Component implements OnInit {
   // https://stackoverflow.com/questions/53377450/reorder-mat-table-rows-with-angular-materials-drag-and-drop
   @ViewChild('table', {static: true}) table: MatTable<MUnitWord>;
 
-  displayedColumns: string[] = ['position', 'ID', 'UNIT', 'PART', 'SEQNUM', 'WORDID', 'WORD', 'NOTE', 'ACCURACY', 'ACTION'];
+  displayedColumns: string[] = ['position', 'id', 'unit', 'part', 'seqnum', 'wordid', 'word', 'note', 'accuracy', 'ACTION'];
 
   appService = container.resolve(AppService);
   wordsUnitService = container.resolve(WordsUnitService);

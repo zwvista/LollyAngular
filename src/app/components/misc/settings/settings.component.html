@@ -7,7 +7,7 @@
             (ngModelChange)="onLangChange()"
             class="select-input">
       @for (o of settingsService.languages; track o) {
-        <option [ngValue]="o">{{ o.NAME }}</option>
+        <option [ngValue]="o">{{ o.name }}</option>
       }
     </select>
   </div>
@@ -20,7 +20,7 @@
             (ngModelChange)="onVoiceChange()"
             class="select-input">
       @for (o of settingsService.voices; track o) {
-        <option [ngValue]="o">{{ o.VOICENAME }}</option>
+        <option [ngValue]="o">{{ o.voicename }}</option>
       }
     </select>
   </div>
@@ -33,7 +33,7 @@
             (ngModelChange)="onDictReferenceChange()"
             class="select-input">
       @for (o of settingsService.dictsReference; track o) {
-        <option [ngValue]="o">{{ o.NAME }}</option>
+        <option [ngValue]="o">{{ o.name }}</option>
       }
     </select>
   </div>
@@ -46,7 +46,7 @@
             (ngModelChange)="onDictNoteChange()"
             class="select-input">
       @for (o of settingsService.dictsNote; track o) {
-        <option [ngValue]="o">{{ o.NAME }}</option>
+        <option [ngValue]="o">{{ o.name }}</option>
       }
     </select>
   </div>
@@ -59,7 +59,7 @@
             (ngModelChange)="onDictTranslationChange()"
             class="select-input">
       @for (o of settingsService.dictsTranslation; track o) {
-        <option [ngValue]="o">{{ o.NAME }}</option>
+        <option [ngValue]="o">{{ o.name }}</option>
       }
     </select>
   </div>
@@ -72,7 +72,7 @@
             (ngModelChange)="onTextbookChange()"
             class="select-input">
       @for (o of settingsService.textbooks; track o) {
-        <option [ngValue]="o">{{ o.NAME }}</option>
+        <option [ngValue]="o">{{ o.name }}</option>
       }
     </select>
   </div>
@@ -81,7 +81,7 @@
   <div class="form-row">
     <label for="unitFrom">Unit:</label>
     <select id="unitFrom"
-            [(ngModel)]="settingsService.USUNITFROM"
+            [(ngModel)]="settingsService.usunitfrom"
             (ngModelChange)="onUnitFromChange()"
             class="select-input">
       @for (o of settingsService.units; track o) {
@@ -90,7 +90,7 @@
     </select>
     <select id="partFrom"
             [disabled]="toTypeIsUnit"
-            [(ngModel)]="settingsService.USPARTFROM"
+            [(ngModel)]="settingsService.uspartfrom"
             (ngModelChange)="onPartFromChange()"
             class="select-input">
       @for (o of settingsService.parts; track o) {
@@ -111,7 +111,7 @@
     </select>
     <select id="unitTo"
             [disabled]="!toTypeIsTo"
-            [(ngModel)]="settingsService.USUNITTO"
+            [(ngModel)]="settingsService.usunitto"
             (ngModelChange)="onUnitToChange()"
             class="select-input">
       @for (o of settingsService.units; track o) {
@@ -120,7 +120,7 @@
     </select>
     <select id="partTo"
             [disabled]="!toTypeIsTo"
-            [(ngModel)]="settingsService.USPARTTO"
+            [(ngModel)]="settingsService.uspartto"
             (ngModelChange)="onPartToChange()"
             class="select-input">
       @for (o of settingsService.parts; track o) {

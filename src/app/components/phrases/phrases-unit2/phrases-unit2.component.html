@@ -32,33 +32,33 @@
       <mat-icon cdkDragHandle [hidden]="!settingsService.isSingleUnitPart || phrasesUnitService.filterType !== 0">reorder</mat-icon>
     </td>
   </ng-container>
-  <ng-container matColumnDef="ID">
-    <th mat-header-cell *matHeaderCellDef> ID </th>
-    <td mat-cell *matCellDef="let row"> {{row.ID}} </td>
+  <ng-container matColumnDef="id">
+    <th mat-header-cell *matHeaderCellDef> id </th>
+    <td mat-cell *matCellDef="let row"> {{row.id}} </td>
   </ng-container>
-  <ng-container matColumnDef="UNIT">
-    <th mat-header-cell *matHeaderCellDef> UNIT </th>
-    <td mat-cell *matCellDef="let row"> {{row.UNIT}} </td>
+  <ng-container matColumnDef="unit">
+    <th mat-header-cell *matHeaderCellDef> unit </th>
+    <td mat-cell *matCellDef="let row"> {{row.unit}} </td>
   </ng-container>
-  <ng-container matColumnDef="PART">
-    <th mat-header-cell *matHeaderCellDef> PART </th>
-    <td mat-cell *matCellDef="let row"> {{row.PART}} </td>
+  <ng-container matColumnDef="part">
+    <th mat-header-cell *matHeaderCellDef> part </th>
+    <td mat-cell *matCellDef="let row"> {{row.part}} </td>
   </ng-container>
-  <ng-container matColumnDef="SEQNUM">
-    <th mat-header-cell *matHeaderCellDef> SEQNUM </th>
-    <td mat-cell *matCellDef="let row"> {{row.SEQNUM}} </td>
+  <ng-container matColumnDef="seqnum">
+    <th mat-header-cell *matHeaderCellDef> seqnum </th>
+    <td mat-cell *matCellDef="let row"> {{row.seqnum}} </td>
   </ng-container>
-  <ng-container matColumnDef="PHRASEID">
-    <th mat-header-cell *matHeaderCellDef> PHRASEID </th>
-    <td mat-cell *matCellDef="let row"> {{row.PHRASEID}} </td>
+  <ng-container matColumnDef="phraseid">
+    <th mat-header-cell *matHeaderCellDef> phraseid </th>
+    <td mat-cell *matCellDef="let row"> {{row.phraseid}} </td>
   </ng-container>
-  <ng-container matColumnDef="PHRASE">
-    <th mat-header-cell *matHeaderCellDef> PHRASE </th>
-    <td mat-cell *matCellDef="let row"> {{row.PHRASE}} </td>
+  <ng-container matColumnDef="phrase">
+    <th mat-header-cell *matHeaderCellDef> phrase </th>
+    <td mat-cell *matCellDef="let row"> {{row.phrase}} </td>
   </ng-container>
-  <ng-container matColumnDef="TRANSLATION">
-    <th mat-header-cell *matHeaderCellDef> TRANSLATION </th>
-    <td mat-cell *matCellDef="let row"> {{row.TRANSLATION}} </td>
+  <ng-container matColumnDef="translation">
+    <th mat-header-cell *matHeaderCellDef> translation </th>
+    <td mat-cell *matCellDef="let row"> {{row.translation}} </td>
   </ng-container>
   <ng-container matColumnDef="ACTION">
     <th mat-header-cell *matHeaderCellDef> ACTION </th>
@@ -66,16 +66,16 @@
       <button mat-mini-fab color="warn" matTooltip="Delete" (click)="deletePhrase(row)">
         <mat-icon fontSet="fa" fontIcon="fa-trash"></mat-icon>
       </button>
-      <button mat-mini-fab color="primary" matTooltip="Edit" (click)="showDetailDialog(row.ID)">
+      <button mat-mini-fab color="primary" matTooltip="Edit" (click)="showDetailDialog(row.id)">
         <mat-icon fontSet="fa" fontIcon="fa-edit"></mat-icon>
       </button>
-      <button mat-mini-fab color="primary" matTooltip="Speak" (click)="settingsService.speak(row.PHRASE)">
+      <button mat-mini-fab color="primary" matTooltip="Speak" (click)="settingsService.speak(row.phrase)">
         <mat-icon fontSet="fa" fontIcon="fa-volume-up"></mat-icon>
       </button>
-      <button mat-mini-fab color="primary" matTooltip="Copy" ngxClipboard [cbContent]="row.PHRASE">
+      <button mat-mini-fab color="primary" matTooltip="Copy" ngxClipboard [cbContent]="row.phrase">
         <mat-icon fontSet="fa" fontIcon="fa-copy"></mat-icon>
       </button>
-      <button mat-mini-fab color="primary" matTooltip="Google Phrase" (click)="googlePhrase(row.PHRASE)">
+      <button mat-mini-fab color="primary" matTooltip="Google Phrase" (click)="googlePhrase(row.phrase)">
         <mat-icon fontSet="fab" fontIcon="fa-google"></mat-icon>
       </button>
     </td>

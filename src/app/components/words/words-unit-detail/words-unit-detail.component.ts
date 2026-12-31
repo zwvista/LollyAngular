@@ -23,7 +23,7 @@ export class WordsUnitDetailComponent implements OnInit {
 
   ngOnInit() {
     const id = this.dialogConfig.data.id;
-    const itemOld = this.wordsUnitService.unitWords.find(value => value.ID === id);
+    const itemOld = this.wordsUnitService.unitWords.find(value => value.id === id);
     this.item = itemOld ? Object.create(itemOld) as MUnitWord : this.wordsUnitService.newUnitWord();
   }
 
@@ -32,8 +32,8 @@ export class WordsUnitDetailComponent implements OnInit {
   }
 
   async save() {
-    this.item.WORD = this.settingsService.autoCorrectInput(this.item.WORD);
-    await (this.item.ID ? this.wordsUnitService.update(this.item) : this.wordsUnitService.create(this.item));
+    this.item.word = this.settingsService.autoCorrectInput(this.item.word);
+    await (this.item.id ? this.wordsUnitService.update(this.item) : this.wordsUnitService.create(this.item));
     this.dialogRef.close();
   }
 }

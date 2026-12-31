@@ -1,14 +1,14 @@
 <mat-dialog-content>
   <div class="row">
     <mat-form-field class="col">
-      <mat-label>ID:</mat-label>
-      <input matInput [(ngModel)]="item.ID" disabled>
+      <mat-label>id:</mat-label>
+      <input matInput [(ngModel)]="item.id" disabled>
     </mat-form-field>
   </div>
   <div class="row">
     <mat-form-field class="col">
-      <mat-label>UNIT:</mat-label>
-      <mat-select [(ngModel)]="item.UNIT">
+      <mat-label>unit:</mat-label>
+      <mat-select [(ngModel)]="item.unit">
         @for (o of settingsService.units; track o) {
           <mat-option [value]="o.value">
             {{o.label}}
@@ -19,8 +19,8 @@
   </div>
   <div class="row">
     <mat-form-field class="col">
-      <mat-label>PART:</mat-label>
-      <mat-select [(ngModel)]="item.PART">
+      <mat-label>part:</mat-label>
+      <mat-select [(ngModel)]="item.part">
         @for (o of settingsService.parts; track o) {
           <mat-option [value]="o.value">
             {{o.label}}
@@ -31,26 +31,26 @@
   </div>
   <div class="row">
     <mat-form-field class="col">
-      <mat-label>SEQNUM:</mat-label>
-      <input matInput [(ngModel)]="item.SEQNUM">
+      <mat-label>seqnum:</mat-label>
+      <input matInput [(ngModel)]="item.seqnum">
     </mat-form-field>
   </div>
   <div class="row">
     <mat-form-field class="col">
-      <mat-label>PHRASEID:</mat-label>
-      <input matInput [(ngModel)]="item.PHRASEID" disabled>
+      <mat-label>phraseid:</mat-label>
+      <input matInput [(ngModel)]="item.phraseid" disabled>
     </mat-form-field>
   </div>
   <div class="row">
     <mat-form-field class="col">
-      <mat-label>PHRASE:</mat-label>
-      <input matInput [(ngModel)]="item.PHRASE">
+      <mat-label>phrase:</mat-label>
+      <input matInput [(ngModel)]="item.phrase">
     </mat-form-field>
   </div>
   <div class="row">
     <mat-form-field class="col">
-      <mat-label>TRANSLATION:</mat-label>
-      <input matInput [(ngModel)]="item.TRANSLATION">
+      <mat-label>translation:</mat-label>
+      <input matInput [(ngModel)]="item.translation">
     </mat-form-field>
   </div>
 </mat-dialog-content>

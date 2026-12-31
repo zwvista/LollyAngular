@@ -54,11 +54,11 @@ export class SettingsComponent implements OnInit, SettingsListener {
   }
 
   async onUnitFromChange() {
-    await this.settingsService.updateUnitFrom(this.settingsService.USUNITFROM);
+    await this.settingsService.updateUnitFrom(this.settingsService.usunitfrom);
   }
 
   async onPartFromChange() {
-    await this.settingsService.updatePartFrom(this.settingsService.USPARTFROM);
+    await this.settingsService.updatePartFrom(this.settingsService.uspartfrom);
   }
 
   async onToTypeChange() {
@@ -74,11 +74,11 @@ export class SettingsComponent implements OnInit, SettingsListener {
   }
 
   async onUnitToChange() {
-    await this.settingsService.updateUnitTo(this.settingsService.USUNITTO);
+    await this.settingsService.updateUnitTo(this.settingsService.usunitto);
   }
 
   async onPartToChange() {
-    await this.settingsService.updateUnitTo(this.settingsService.USPARTTO);
+    await this.settingsService.updateUnitTo(this.settingsService.uspartto);
   }
 
   onGetData(): void {

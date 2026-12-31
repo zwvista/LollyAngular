@@ -23,7 +23,7 @@ export class PatternsDetailComponent implements OnInit {
 
   ngOnInit() {
     const id = this.dialogConfig.data.id;
-    const itemOld = this.patternsService.patterns.find(value => value.ID === id);
+    const itemOld = this.patternsService.patterns.find(value => value.id === id);
     this.item = itemOld ? Object.create(itemOld) as MPattern : this.patternsService.newPattern();
   }
 
@@ -32,8 +32,8 @@ export class PatternsDetailComponent implements OnInit {
   }
 
   async save() {
-    this.item.PATTERN = this.settingsService.autoCorrectInput(this.item.PATTERN);
-    await (this.item.ID ? this.patternsService.update(this.item) : this.patternsService.create(this.item));
+    this.item.pattern = this.settingsService.autoCorrectInput(this.item.pattern);
+    await (this.item.id ? this.patternsService.update(this.item) : this.patternsService.create(this.item));
     this.dialogRef.close();
   }
 }

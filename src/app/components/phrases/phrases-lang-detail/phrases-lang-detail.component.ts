@@ -23,7 +23,7 @@ export class PhrasesLangDetailComponent implements OnInit {
 
   ngOnInit() {
     const id = this.dialogConfig.data.id;
-    const itemOld = this.phrasesLangService.langPhrases.find(value => value.ID === id);
+    const itemOld = this.phrasesLangService.langPhrases.find(value => value.id === id);
     this.item = itemOld ? Object.create(itemOld) as MLangPhrase : this.phrasesLangService.newLangPhrase();
   }
 
@@ -32,8 +32,8 @@ export class PhrasesLangDetailComponent implements OnInit {
   }
 
   async save() {
-    this.item.PHRASE = this.settingsService.autoCorrectInput(this.item.PHRASE);
-    await (this.item.ID ? this.phrasesLangService.update(this.item) : this.phrasesLangService.create(this.item));
+    this.item.phrase = this.settingsService.autoCorrectInput(this.item.phrase);
+    await (this.item.id ? this.phrasesLangService.update(this.item) : this.phrasesLangService.create(this.item));
     this.dialogRef.close();
   }
 }

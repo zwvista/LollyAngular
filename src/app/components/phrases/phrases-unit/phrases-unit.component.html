@@ -14,14 +14,14 @@
   <ng-template pTemplate="header">
     <tr>
       <th style="width:2em">No.</th>
-      <th>ID</th>
-      <th>UNIT</th>
-      <th>PART</th>
-      <th>SEQNUM</th>
-      <th>PHRASEID</th>
-      <th>PHRASE</th>
-      <th>TRANSLATION</th>
-      <th>ACTIONS</th>
+      <th>id</th>
+      <th>unit</th>
+      <th>part</th>
+      <th>seqnum</th>
+      <th>phraseid</th>
+      <th>phrase</th>
+      <th>translation</th>
+      <th>actions</th>
     </tr>
   </ng-template>
   <ng-template pTemplate="body" let-row let-index="rowIndex">
@@ -29,23 +29,23 @@
       <td>
         <i [hidden]="!settingsService.isSingleUnitPart || phrasesUnitService.filterType !== 0" class="fa fa-bars" pReorderableRowHandle></i>
       </td>
-      <td>{{row.ID}}</td>
-      <td>{{row.UNITSTR}}</td>
-      <td>{{row.PARTSTR}}</td>
-      <td>{{row.SEQNUM}}</td>
-      <td>{{row.PHRASEID}}</td>
-      <td>{{row.PHRASE}}</td>
-      <td>{{row.TRANSLATION}}</td>
+      <td>{{row.id}}</td>
+      <td>{{row.unitstr}}</td>
+      <td>{{row.partstr}}</td>
+      <td>{{row.seqnum}}</td>
+      <td>{{row.phraseid}}</td>
+      <td>{{row.phrase}}</td>
+      <td>{{row.translation}}</td>
       <td>
         <p-button icon="fa fa-trash" [rounded]="true" severity="danger"
                   pTooltip="Delete" tooltipPosition="top" (click)="deletePhrase(row)" />
-        <p-button icon="fa fa-edit" [rounded]="true" pTooltip="Edit" tooltipPosition="top" (click)="showDetailDialog(row.ID)" />
-        <p-button icon="fa fa-volume-up" [rounded]="true" (click)="settingsService.speak(row.PHRASE)"
+        <p-button icon="fa fa-edit" [rounded]="true" pTooltip="Edit" tooltipPosition="top" (click)="showDetailDialog(row.id)" />
+        <p-button icon="fa fa-volume-up" [rounded]="true" (click)="settingsService.speak(row.phrase)"
                 pTooltip="Speak" tooltipPosition="top" />
         <!-- https://stackoverflow.com/questions/45768583/angular-4-copy-text-to-clipboard -->
-        <p-button icon="fa fa-copy" [rounded]="true" ngxClipboard [cbContent]="row.PHRASE"
+        <p-button icon="fa fa-copy" [rounded]="true" ngxClipboard [cbContent]="row.phrase"
                 pTooltip="Copy" tooltipPosition="top" />
-        <p-button icon="fab fa-google" [rounded]="true" (click)="googlePhrase(row.PHRASE)"
+        <p-button icon="fab fa-google" [rounded]="true" (click)="googlePhrase(row.phrase)"
                 pTooltip="Google Phrase" tooltipPosition="top" />
       </td>
     </tr>

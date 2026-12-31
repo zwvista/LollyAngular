@@ -23,7 +23,7 @@ export class WordsTextbookDetail2Component implements OnInit {
 
   ngOnInit() {
     const id = this.data.id;
-    this.item = Object.create(this.wordsUnitService.textbookWords.find(value => value.ID === id)!) as MUnitWord;
+    this.item = Object.create(this.wordsUnitService.textbookWords.find(value => value.id === id)!) as MUnitWord;
   }
 
   cancel() {
@@ -31,7 +31,7 @@ export class WordsTextbookDetail2Component implements OnInit {
   }
 
   async save() {
-    this.item.WORD = this.settingsService.autoCorrectInput(this.item.WORD);
+    this.item.word = this.settingsService.autoCorrectInput(this.item.word);
     await this.wordsUnitService.update(this.item);
     this.dialogRef.close();
   }

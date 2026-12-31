@@ -16,7 +16,7 @@ import { WordsTextbookDetail2Component } from '../words-textbook-detail2/words-t
 })
 export class WordsTextbook2Component implements OnInit {
 
-  displayedColumns: string[] = ['ID', 'TEXTBOOKNAME', 'UNIT', 'PART', 'SEQNUM', 'WORDID', 'WORD', 'NOTE', 'ACCURACY', 'ACTION'];
+  displayedColumns: string[] = ['id', 'textbookname', 'unit', 'part', 'seqnum', 'wordid', 'word', 'note', 'accuracy', 'ACTION'];
 
   appService = container.resolve(AppService);
   wordsUnitService = container.resolve(WordsUnitService);

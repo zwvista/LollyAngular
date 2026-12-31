@@ -23,7 +23,7 @@ export class WordsLangDetail2Component implements OnInit {
 
   ngOnInit() {
     const id = this.data.id;
-    const itemOld = this.wordsLangService.langWords.find(value => value.ID === id);
+    const itemOld = this.wordsLangService.langWords.find(value => value.id === id);
     this.item = itemOld ? Object.create(itemOld) as MLangWord : this.wordsLangService.newLangWord();
   }
 
@@ -32,8 +32,8 @@ export class WordsLangDetail2Component implements OnInit {
   }
 
   async save() {
-    this.item.WORD = this.settingsService.autoCorrectInput(this.item.WORD);
-    await (this.item.ID ? this.wordsLangService.update(this.item) : this.wordsLangService.create(this.item));
+    this.item.word = this.settingsService.autoCorrectInput(this.item.word);
+    await (this.item.id ? this.wordsLangService.update(this.item) : this.wordsLangService.create(this.item));
     this.dialogRef.close();
   }
 }

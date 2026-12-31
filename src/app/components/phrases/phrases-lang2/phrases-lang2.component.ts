@@ -16,7 +16,7 @@ import { PhrasesLangDetail2Component } from '../phrases-lang-detail2/phrases-lan
 })
 export class PhrasesLang2Component implements OnInit {
 
-  displayedColumns: string[] = ['ID', 'PHRASE', 'TRANSLATION', 'ACTION'];
+  displayedColumns: string[] = ['id', 'phrase', 'translation', 'ACTION'];
 
   appService = container.resolve(AppService);
   phrasesLangService = container.resolve(PhrasesLangService);

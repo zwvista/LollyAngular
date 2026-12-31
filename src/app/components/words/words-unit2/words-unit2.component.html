@@ -51,37 +51,37 @@
       <mat-icon cdkDragHandle [hidden]="!settingsService.isSingleUnitPart || wordsUnitService.filterType !== 0">reorder</mat-icon>
     </td>
   </ng-container>
-  <ng-container matColumnDef="ID">
-    <th mat-header-cell *matHeaderCellDef> ID </th>
-    <td mat-cell *matCellDef="let row"> {{row.ID}} </td>
+  <ng-container matColumnDef="id">
+    <th mat-header-cell *matHeaderCellDef> id </th>
+    <td mat-cell *matCellDef="let row"> {{row.id}} </td>
   </ng-container>
-  <ng-container matColumnDef="UNIT">
-    <th mat-header-cell *matHeaderCellDef> UNIT </th>
-    <td mat-cell *matCellDef="let row"> {{row.UNITSTR}} </td>
+  <ng-container matColumnDef="unit">
+    <th mat-header-cell *matHeaderCellDef> unit </th>
+    <td mat-cell *matCellDef="let row"> {{row.unitstr}} </td>
   </ng-container>
-  <ng-container matColumnDef="PART">
-    <th mat-header-cell *matHeaderCellDef> PART </th>
-    <td mat-cell *matCellDef="let row"> {{row.PARTSTR}} </td>
+  <ng-container matColumnDef="part">
+    <th mat-header-cell *matHeaderCellDef> part </th>
+    <td mat-cell *matCellDef="let row"> {{row.partstr}} </td>
   </ng-container>
-  <ng-container matColumnDef="SEQNUM">
-    <th mat-header-cell *matHeaderCellDef> SEQNUM </th>
-    <td mat-cell *matCellDef="let row"> {{row.SEQNUM}} </td>
+  <ng-container matColumnDef="seqnum">
+    <th mat-header-cell *matHeaderCellDef> seqnum </th>
+    <td mat-cell *matCellDef="let row"> {{row.seqnum}} </td>
   </ng-container>
-  <ng-container matColumnDef="WORDID">
-    <th mat-header-cell *matHeaderCellDef> WORDID </th>
-    <td mat-cell *matCellDef="let row"> {{row.WORDID}} </td>
+  <ng-container matColumnDef="wordid">
+    <th mat-header-cell *matHeaderCellDef> wordid </th>
+    <td mat-cell *matCellDef="let row"> {{row.wordid}} </td>
   </ng-container>
-  <ng-container matColumnDef="WORD">
-    <th mat-header-cell *matHeaderCellDef> WORD </th>
-    <td mat-cell *matCellDef="let row"> {{row.WORD}} </td>
+  <ng-container matColumnDef="word">
+    <th mat-header-cell *matHeaderCellDef> word </th>
+    <td mat-cell *matCellDef="let row"> {{row.word}} </td>
   </ng-container>
-  <ng-container matColumnDef="NOTE">
-    <th mat-header-cell *matHeaderCellDef> NOTE </th>
-    <td mat-cell *matCellDef="let row"> {{row.NOTE}} </td>
+  <ng-container matColumnDef="note">
+    <th mat-header-cell *matHeaderCellDef> note </th>
+    <td mat-cell *matCellDef="let row"> {{row.note}} </td>
   </ng-container>
-  <ng-container matColumnDef="ACCURACY">
-    <th mat-header-cell *matHeaderCellDef> ACCURACY </th>
-    <td mat-cell *matCellDef="let row"> {{row.ACCURACY}} </td>
+  <ng-container matColumnDef="accuracy">
+    <th mat-header-cell *matHeaderCellDef> accuracy </th>
+    <td mat-cell *matCellDef="let row"> {{row.accuracy}} </td>
   </ng-container>
   <ng-container matColumnDef="ACTION">
     <th mat-header-cell *matHeaderCellDef> ACTION </th>
@@ -89,17 +89,17 @@
       <button mat-mini-fab color="warn" matTooltip="Delete" (click)="deleteWord(row)">
         <mat-icon fontSet="fa" fontIcon="fa-trash"></mat-icon>
       </button>
-      <button mat-mini-fab color="primary" matTooltip="Edit" (click)="showDetailDialog(row.ID)">
+      <button mat-mini-fab color="primary" matTooltip="Edit" (click)="showDetailDialog(row.id)">
         <mat-icon fontSet="fa" fontIcon="fa-edit"></mat-icon>
       </button>
       <button mat-mini-fab color="primary" matTooltip="Speak"
-        [hidden]="!settingsService.selectedVoice" (click)="settingsService.speak(row.WORD)">
+        [hidden]="!settingsService.selectedVoice" (click)="settingsService.speak(row.word)">
         <mat-icon fontSet="fa" fontIcon="fa-volume-up"></mat-icon>
       </button>
-      <button mat-mini-fab color="primary" matTooltip="Copy" ngxClipboard [cbContent]="row.WORD">
+      <button mat-mini-fab color="primary" matTooltip="Copy" ngxClipboard [cbContent]="row.word">
         <mat-icon fontSet="fa" fontIcon="fa-copy"></mat-icon>
       </button>
-      <button mat-mini-fab color="primary" matTooltip="Google Word" (click)="googleWord(row.WORD)">
+      <button mat-mini-fab color="primary" matTooltip="Google Word" (click)="googleWord(row.word)">
         <mat-icon fontSet="fab" fontIcon="fa-google"></mat-icon>
       </button>
       <a routerLink="/words-dict/unit/{{index}}">

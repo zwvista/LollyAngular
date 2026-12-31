@@ -1,32 +1,32 @@
 <div class="field grid mt-2 mb-2">
-  <label class="col-2" for="ID">ID:</label>
-  <input class="col" id="ID" type="text" pInputText [(ngModel)]="item.ID" disabled>
+  <label class="col-2" for="id">id:</label>
+  <input class="col" id="id" type="text" pInputText [(ngModel)]="item.id" disabled>
 </div>
 <div class="field grid mb-2">
-  <label class="col-2" for="UNIT">UNIT:</label>
-  <p-dropdown id="UNIT" autoWidth="false" class="col" [options]="settingsService.units" [(ngModel)]="item.UNIT">
+  <label class="col-2" for="unit">unit:</label>
+  <p-dropdown id="unit" autoWidth="false" class="col" [options]="settingsService.units" [(ngModel)]="item.unit">
   </p-dropdown>
 </div>
 <div class="field grid mb-2">
-  <label class="col-2" for="PART">PART:</label>
-  <p-dropdown id="PART" autoWidth="false" class="col" [options]="settingsService.parts" [(ngModel)]="item.PART">
+  <label class="col-2" for="part">part:</label>
+  <p-dropdown id="part" autoWidth="false" class="col" [options]="settingsService.parts" [(ngModel)]="item.part">
   </p-dropdown>
 </div>
 <div class="field grid mb-2">
-  <label class="col-2" for="SEQNUM">SEQNUM:</label>
-  <input class="col" id="SEQNUM" type="text" pInputText [(ngModel)]="item.SEQNUM">
+  <label class="col-2" for="seqnum">seqnum:</label>
+  <input class="col" id="seqnum" type="text" pInputText [(ngModel)]="item.seqnum">
 </div>
 <div class="field grid mt-2 mb-2">
-  <label class="col-2" for="PHRASEID">PHRASEID:</label>
-  <input class="col" id="PHRASEID" type="text" pInputText [(ngModel)]="item.PHRASEID" disabled>
+  <label class="col-2" for="phraseid">phraseid:</label>
+  <input class="col" id="phraseid" type="text" pInputText [(ngModel)]="item.phraseid" disabled>
 </div>
 <div class="field grid mb-2">
-  <label class="col-2" for="PHRASE">PHRASE:</label>
-  <input class="col" id="PHRASE" type="text" pInputText [(ngModel)]="item.PHRASE">
+  <label class="col-2" for="phrase">phrase:</label>
+  <input class="col" id="phrase" type="text" pInputText [(ngModel)]="item.phrase">
 </div>
 <div class="field grid mb-2">
-  <label class="col-2" for="TRANSLATION">TRANSLATION:</label>
-  <input class="col" id="TRANSLATION" type="text" pInputText [(ngModel)]="item.TRANSLATION">
+  <label class="col-2" for="translation">translation:</label>
+  <input class="col" id="translation" type="text" pInputText [(ngModel)]="item.translation">
 </div>
 <div class="flex justify-content-end">
   <p-button label="Cancel" [rounded]="true" (click)="cancel()" severity="secondary" class="mr-2" />

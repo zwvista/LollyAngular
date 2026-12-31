@@ -23,7 +23,7 @@ export class PhrasesUnitDetailComponent implements OnInit {
 
   ngOnInit() {
     const id = this.dialogConfig.data.id;
-    const itemOld = this.phrasesUnitService.unitPhrases.find(value => value.ID === id);
+    const itemOld = this.phrasesUnitService.unitPhrases.find(value => value.id === id);
     this.item = itemOld ? Object.create(itemOld) as MUnitPhrase : this.phrasesUnitService.newUnitPhrase();
   }
 
@@ -32,8 +32,8 @@ export class PhrasesUnitDetailComponent implements OnInit {
   }
 
   async save() {
-    this.item.PHRASE = this.settingsService.autoCorrectInput(this.item.PHRASE);
-    await (this.item.ID ? this.phrasesUnitService.update(this.item) : this.phrasesUnitService.create(this.item));
+    this.item.phrase = this.settingsService.autoCorrectInput(this.item.phrase);
+    await (this.item.id ? this.phrasesUnitService.update(this.item) : this.phrasesUnitService.create(this.item));
     this.dialogRef.close();
   }
 }

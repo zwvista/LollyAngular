@@ -1,20 +1,20 @@
 <mat-dialog-content>
   <div class="row">
     <mat-form-field class="col">
-      <mat-label>ID:</mat-label>
-      <input matInput [(ngModel)]="item.ID" disabled>
+      <mat-label>id:</mat-label>
+      <input matInput [(ngModel)]="item.id" disabled>
     </mat-form-field>
   </div>
   <div class="row">
     <mat-form-field class="col">
-      <mat-label>TEXTBOOK:</mat-label>
-      <input matInput [(ngModel)]="item.TEXTBOOKNAME" disabled>
+      <mat-label>textbook:</mat-label>
+      <input matInput [(ngModel)]="item.textbookname" disabled>
     </mat-form-field>
   </div>
   <div class="row">
     <mat-form-field class="col">
-      <mat-label>UNIT:</mat-label>
-      <mat-select [(ngModel)]="item.UNIT">
+      <mat-label>unit:</mat-label>
+      <mat-select [(ngModel)]="item.unit">
         @for (o of settingsService.units; track o) {
           <mat-option [value]="o.value">
             {{o.label}}
@@ -25,8 +25,8 @@
   </div>
   <div class="row">
     <mat-form-field class="col">
-      <mat-label>PART:</mat-label>
-      <mat-select [(ngModel)]="item.PART">
+      <mat-label>part:</mat-label>
+      <mat-select [(ngModel)]="item.part">
         @for (o of settingsService.parts; track o) {
           <mat-option [value]="o.value">
             {{o.label}}
@@ -37,38 +37,38 @@
   </div>
   <div class="row">
     <mat-form-field class="col">
-      <mat-label>SEQNUM:</mat-label>
-      <input matInput [(ngModel)]="item.SEQNUM">
+      <mat-label>seqnum:</mat-label>
+      <input matInput [(ngModel)]="item.seqnum">
     </mat-form-field>
   </div>
   <div class="row">
     <mat-form-field class="col">
-      <mat-label>WORDID:</mat-label>
-      <input matInput [(ngModel)]="item.WORDID" disabled>
+      <mat-label>wordid:</mat-label>
+      <input matInput [(ngModel)]="item.wordid" disabled>
     </mat-form-field>
   </div>
   <div class="row">
     <mat-form-field class="col">
-      <mat-label>WORD:</mat-label>
-      <input matInput [(ngModel)]="item.WORD">
+      <mat-label>word:</mat-label>
+      <input matInput [(ngModel)]="item.word">
     </mat-form-field>
   </div>
   <div class="row">
     <mat-form-field class="col">
-      <mat-label>NOTE:</mat-label>
-      <input matInput [(ngModel)]="item.NOTE">
+      <mat-label>note:</mat-label>
+      <input matInput [(ngModel)]="item.note">
     </mat-form-field>
   </div>
   <div class="row">
     <mat-form-field class="col">
-      <mat-label>FAMIID:</mat-label>
-      <input matInput [(ngModel)]="item.FAMIID" disabled>
+      <mat-label>famiid:</mat-label>
+      <input matInput [(ngModel)]="item.famiid" disabled>
     </mat-form-field>
   </div>
   <div class="row">
     <mat-form-field class="col">
-      <mat-label>ACCURACY:</mat-label>
-      <input matInput [value]="item.ACCURACY" disabled>
+      <mat-label>accuracy:</mat-label>
+      <input matInput [value]="item.accuracy" disabled>
     </mat-form-field>
   </div>
 </mat-dialog-content>

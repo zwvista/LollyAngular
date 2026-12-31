@@ -34,9 +34,9 @@ export class WordsDictComponent implements OnInit {
   ngOnInit() {
     const dictType = this.route.snapshot.paramMap.get('type');
     this.words =
-      dictType === 'unit' ? this.wordsUnitService.unitWords.map(v  => ({label: v.WORD, value: v.WORD})) :
-      dictType === 'textbook' ? this.wordsUnitService.textbookWords.map(v  => ({label: v.WORD, value: v.WORD})) :
-      this.wordsLangService.langWords.map(v  => ({label: v.WORD, value: v.WORD}));
+      dictType === 'unit' ? this.wordsUnitService.unitWords.map(v  => ({label: v.word, value: v.word})) :
+      dictType === 'textbook' ? this.wordsUnitService.textbookWords.map(v  => ({label: v.word, value: v.word})) :
+      this.wordsLangService.langWords.map(v  => ({label: v.word, value: v.word}));
     this.selectedWord = this.words[+this.route.snapshot.paramMap.get('index')].value;
     this.selectedDictReference = this.settingsService.selectedDictReference;
     if (this.selectedWord) this.refreshDict();
@@ -49,7 +49,7 @@ export class WordsDictComponent implements OnInit {
   async refreshDict() {
     const item = this.selectedDictReference;
     const url = item.urlString(this.selectedWord, this.settingsService.autoCorrects);
-    if (item.DICTTYPENAME === 'OFFLINE') {
+    if (item.dicttypename === 'OFFLINE') {
       this.dictUrl = 'about:blank';
       const html = await this.htmlService.getHtml(url);
       this.dictSrc = item.htmlString(html, this.selectedWord)

@@ -16,7 +16,7 @@ import { PhrasesTextbookDetail2Component } from '../phrases-textbook-detail2/phr
 })
 export class PhrasesTextbook2Component implements OnInit {
 
-  displayedColumns: string[] = ['ID', 'TEXTBOOKNAME', 'UNIT', 'PART', 'SEQNUM', 'PHRASEID', 'PHRASE', 'TRANSLATION', 'ACTION'];
+  displayedColumns: string[] = ['id', 'textbookname', 'unit', 'part', 'seqnum', 'phraseid', 'phrase', 'translation', 'ACTION'];
 
   appService = container.resolve(AppService);
   phrasesUnitService = container.resolve(PhrasesUnitService);
